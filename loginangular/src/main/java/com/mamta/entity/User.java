@@ -15,6 +15,7 @@ public class User {
 	private String username;
 	private String email;
 	private String password;
+	
 	public User(long id, String username, String email, String password) {
 		super();
 		this.id = id;

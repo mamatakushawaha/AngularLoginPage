@@ -4,10 +4,12 @@ public class JwtResponse {
 
 	private String token;
 	private String message;
-	public JwtResponse(String token, String message) {
+	private String username;
+	public JwtResponse(String token, String message,String username) {
 		super();
 		this.token = token;
 		this.message = message;
+		this.username=username;
 	}
 	public String getToken() {
 		return token;
@@ -20,6 +22,12 @@ public class JwtResponse {
 	}
 	public void setMessage(String message) {
 		this.message = message;
+	}
+	public String getUsername() {
+		return username;
+	}
+	public void setUsername(String username) {
+		this.username = username;
 	}
 	
 	

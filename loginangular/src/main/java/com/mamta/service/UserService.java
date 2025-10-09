@@ -54,8 +54,9 @@ public class UserService {
 
 	    if (authentication.isAuthenticated()) {
 	    	
-	    	String token= jwtService.generateToken(user.getUsername());	    	
-	        return new JwtResponse(token,"User login successfully");
+	    	String token= jwtService.generateToken(user.getUsername());	
+	    	 String username = user.getUsername();
+	        return new JwtResponse(token,"User login successfully",username);
 	    } else {
 	        throw new RuntimeException("Invalid username or password");
 	    }
